@@ -5,6 +5,6 @@
     {"name": "Newstalk ZB", "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_11.mp3", "type": "audio/mpeg"},
     {"name": "Station 4", "url": "", "type": "audio/mpeg"},
     {"name": "Station 5", "url": "", "type": "audio/mpeg"},
-    {"name": "Station 6", "url": "", "type": "audio/mpeg"}
+    {"name": "Spare 6", "url": "", "type": "audio/mpeg"}
   ]
 }
