@@ -1,0 +1,10 @@
+{
+  "stations": [
+    {"name": "RNZ National", "url": "https://radionz.streamguys1.com/national/national/playlist.m3u8", "type": "application/x-mpegURL"},
+    {"name": "RNZ Concert", "url": "https://radionz.streamguys1.com/concert/concert/playlist.m3u8", "type": "application/x-mpegURL"},
+    {"name": "Newstalk ZB", "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_11.mp3", "type": "audio/mpeg"},
+    {"name": "Station 4", "url": "", "type": "audio/mpeg"},
+    {"name": "Station 5", "url": "", "type": "audio/mpeg"},
+    {"name": "Station 6", "url": "", "type": "audio/mpeg"}
+  ]
+}
